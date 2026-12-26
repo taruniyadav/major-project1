@@ -1,4 +1,4 @@
-#  Emotion Aware Intelligent Model (EAIM)
+#  Emotion Aware Adaptive Learning System (EAIM)
 
 
 
